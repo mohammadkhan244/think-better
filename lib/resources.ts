@@ -99,7 +99,7 @@ Return ONLY this exact JSON. No markdown. No preamble. No explanation:
 
   try {
     const response = await client.messages.create({
-      model: 'claude-sonnet-4-20250514',
+      model: 'claude-sonnet-4-5',
       max_tokens: 500,
       temperature: 0,
       messages: [{ role: 'user', content: prompt }]

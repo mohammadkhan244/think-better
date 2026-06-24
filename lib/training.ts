@@ -121,7 +121,7 @@ Return ONLY this exact JSON, nothing else:
 
   try {
     const response = await client.messages.create({
-      model: 'claude-sonnet-4-20250514',
+      model: 'claude-sonnet-4-5',
       max_tokens: 400,
       temperature: 0.7,
       messages: [{ role: 'user', content: llmPrompt }]
@@ -175,7 +175,7 @@ Return ONLY this exact JSON, nothing else:
 
   try {
     const response = await client.messages.create({
-      model: 'claude-sonnet-4-20250514',
+      model: 'claude-sonnet-4-5',
       max_tokens: 400,
       temperature: 0.7,
       messages: [{ role: 'user', content: llmPrompt }]
